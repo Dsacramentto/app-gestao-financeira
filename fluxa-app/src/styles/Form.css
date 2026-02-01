@@ -1,0 +1,16 @@
+.register-form {
+  display: flex;
+  max-width: 300px;
+  margin: auto;
+  flex-direction: column;
+  align-content: center;
+}
+
+.register-form input {
+  margin-bottom: 30px;
+  width: 200px;
+}
+
+.register-form button {
+  width: 200px;
+}
