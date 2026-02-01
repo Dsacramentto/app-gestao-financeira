@@ -5,21 +5,24 @@ function App() {
   return (
     <div className="App">
       <main>
-        <h3>Comece a organizar suas finanças.</h3>
-        <h2>Crie sua conta. É rápido e fácil.</h2>
+        <div className="copy-text">
+        <h1>Comece a organizar suas finanças. <i className="emphasis">Crie sua conta. É rápido e fácil.</i></h1>
         <span>
-          Junte-se a milhares de pessoas que transformaram sua vida com o fluxa,
+          Junte-se a milhares de pessoas que transformaram suas vidas com o Fluxa!
         </span>
-        <Form></Form>;
+        </div>
+        <Form></Form>
+        <div className="secondary-links">
         <a href="#" target="_self">
           Esqueceu a senha?
         </a>
         <span>
           Já tem uma conta?{" "}
-          <a href="#" target="_self">
+          <a className="emphasis" href="#" target="_self">
             Faça Login
           </a>
         </span>
+        </div>
       </main>
     </div>
   );

@@ -1,12 +1,78 @@
-/*Reset CSS*/
+@import url(Global.css);
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
 body {
-  margin: 0;
-  padding: 0;
-  font-family: "Helvetica Neue", sans-serif;
+    font-family: 'Poppins', sans-serif;
+    background-color: var(--gray);
+    color: var(--dark-gray);
+    overflow-x: hidden;
 }
 
 main {
-  width: 100vw;
-  height: 100vh;
-  align-content: center;
+    width: 100vw;
+    height: 100vh;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    padding: 20px;
+}
+
+.copy-text {
+    max-width: 550px;
+    width: 100%;
+    margin-bottom: 10px;
+    text-align: left;
+}
+
+.copy-text h1 {
+    font-size: 1.8rem;
+    font-weight: 800;
+    line-height: 1.1;
+    margin-bottom: 10px;
+}
+
+.copy-text span {
+    font-size: 0.95rem;
+    color: var(--dark-gray);
+    opacity: 0.8;
+}
+
+.emphasis {
+    font-style: normal;
+    color: var(--emphasis);
+}
+
+.secondary-links {
+    display: flex;
+    width: 100%;
+    max-width: 550px;
+    justify-content: space-between;
+    align-items: center;
+    margin-top: 15px;
+    font-size: 0.9rem;
+}
+
+.secondary-links a {
+    text-decoration: none;
+    color: var(--dark-gray);
+    font-weight: 600;
+    transition: color 0.2s;
+}
+
+.secondary-links a:hover {
+    color: var(--emphasis);
+}
+
+/*Resposividade*/
+@media screen and (max-width:600px) {
+  .secondary-links span{
+    text-align: right;
+  }
+  
 }
